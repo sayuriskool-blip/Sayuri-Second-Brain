@@ -1,1 +1,17 @@
-# biz-ideas
+# Business Ideas
+
+Each business idea has its own folder containing `verbatim-prompts.md`: the user's original wording in chronological order. ChatGPT-generated replies and suggestions are excluded, including assistant responses pasted into a user message.
+
+| Idea | Verbatim prompts |
+|---|---|
+| 1 — AI-agent website optimization | [01-ai-agent-website-optimization](01-ai-agent-website-optimization/verbatim-prompts.md) |
+| 2 — Thought Band / wearable AI voice recorder | [02-thought-band](02-thought-band/verbatim-prompts.md) |
+| 3 — Personalized AI study guide & academic manager | [03-ai-study-guide-academic-manager](03-ai-study-guide-academic-manager/verbatim-prompts.md) |
+| 4 — In-store pharmacy product comparison kiosk | [04-pharmacy-product-comparison-kiosk](04-pharmacy-product-comparison-kiosk/verbatim-prompts.md) |
+| 6 — Speech-assisted handwriting recognition | [06-goodnotes-speech-assisted-handwriting](06-goodnotes-speech-assisted-handwriting/verbatim-prompts.md) |
+| 7 — Use Social Media Less | [07-use-social-media-less](07-use-social-media-less/verbatim-prompts.md) |
+| 8 — Chronological journaling app | [08-chronological-journaling-app](08-chronological-journaling-app/verbatim-prompts.md) |
+
+Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
+
+The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root is retained as a historical source archive. The per-idea folders are the primary location for future prompts. Passages discussing multiple ideas have been separated without rewriting the user's wording. The preexisting Thought Band folder, including prompts from the separate Thought Band conversation, was preserved.
