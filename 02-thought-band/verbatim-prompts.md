@@ -1,0 +1,79 @@
+# Thought Band — Verbatim User Prompts
+
+This file preserves the user's original wording from the conversation about the wearable AI voice recorder / Thought Band, in chronological order. Prompts are transcribed as visible, without grammar corrections or paraphrasing. Responses by the assistant are excluded. Dates are approximate conversation dates where known.
+
+## 1 — October 29, 2026 — Initial concept
+
+> Add to my business ideas list a wearable AI voice recorder that is, that you just press one button and it starts recording, and then you unpress the button and it stops recording, and you can market it to ADHD or mental health and say and cite a study that shows that people with ADHD struggle with there are more steps to initiate a task. And so by doing this, it would help them work better with their psychiatrists and log information right away and not procrastinate it and thus lead to better treatment.
+
+## 2 — November 6, 2026 — Local privacy
+
+> I would wanna make the ai recorder somehow run locally so data isn’t compromised and people feel safe
+
+## 3 — November 6, 2026 — Personal and commercial use; sensitive disclosures
+
+> I want to make this both for personal use and then to sell. It’s important to make this local because I’m assuming that because mental health topics are being discussed they will probably be passing inventions of suicidal ideation which is common, but this should not cause the AI to start functioning and it should just record it as normal thoughts is this possible without it being a local model that doesn’t have any restrictions
+
+## 4 — November 6, 2026 — Prior journal workflow refusal
+
+> But when I tried to create a similar workflow on ChatGPT about a journal, it said that it would not be able to help if there were such disclosures
+
+## 5 — November 6, 2026 — Granola free tier question
+
+> Heard him in Does granola have a fruit tier that could work as the AI backend for this
+
+## 6 — November 6–7, 2026 — Context-aware AI transcription
+
+> Can you like another important part is that the voice transcription itself has to use AI so that it can allow natural speech and use context to figure out what a word is if a word is spoken with an accent or unclearly
+
+## 7 — November 6–7, 2026 — Running models on older phones
+
+> Is there a way to run local models on phones? And what if the phones are like old?
+
+## 8 — November 6–7, 2026 — Cloud acceptable for initial development
+
+> Okay, never mind, actually I can push the requirement for local models for later. And for now just go with what's easier. So cloud is fine
+
+## 9 — November 6–7, 2026 — Minimum viable hardware-to-website workflow
+
+> Okay, so before I get into designing, how I want the app UI to look and how to like organize and like when to summarize and all that. The first thing is that I need to be able to record on the wearable device. I think like a wristband. So you should be able to speak into the wristband with one click. And then the clean version, the cleaned up like AI can textually transcribe but still like supposed to be a 100% accurate to what is said. The transcribed version needs to be transmitted and shown in the app. And there can be an option like to see the raw transcription. Never mind. Don't make that an option yet. Right now just bare minimum is to get the recording and then put it into the app or I guess for now it's a website
+
+## 10 — November 6–7, 2026 — Offline buffering, automatic sync, deletion
+
+> Bueno, the big so I'm guessing there's limited storage, like a limited like amount of audio that that thing can keep on it, on device locally. So would I want to happen is if the user is connected to Wi-Fi or even if they don't have Wi-Fi, if they're connected to their phone or some device through Bluetooth, then it should upload all the recordings to the app and then delete it off of the wristwatch so that in the event that there is no Wi-Fi and the user is away from their phone, then the wristwatch will still have a certain number of hours of audio that it can record. I also have a question. Is it able to transmit information to the website just using Bluetooth if there's no Wi-Fi?
+
+## 11 — November 6–7, 2026 — Safari Bluetooth extension
+
+> Are there any Safari extensions that could make the Bluetooth work with Safari to transmit the information to the website even if the user doesn't have Wi-Fi?
+
+## 12 — November 6–7, 2026 — Cellular data clarification
+
+> Well, if there's no Wi-Fi but there's cellular data, then you wouldn't have to use Bluetooth. You could just use the cellular data to upload it to the website
+
+## 13 — November 6–7, 2026 — Hardware costs and cellular alternatives
+
+> How much does the current device that you were proposing cost? And then if there's a similar device but that does have cellular connection capabilities, then what is the price for that one?
+
+## 14 — November 6–7, 2026 — Wi-Fi provisioning and USC network authentication
+
+> A lot of people having Wi-Fi only seems like a bit of a downside. And also how would it connect to each Wi-Fi network? Because like, for example, USC Wi-Fi requires login. So how would it be able to, would you have to configure it in the app and have to connect to each different Wi-Fi network through the app so that the device can use it?
+
+## 15 — November 6–7, 2026 — Entirely local workflow with a companion phone
+
+> You guys how difficult would it be if I did have a companion app in nearby phone to make everything completely local
+
+## 16 — November 6–7, 2026 — Consumer concern about AI training
+
+> I know where to like only the AI part has to be local because I feel like most people don't really care. I feel like most people would just be like afraid that it's going to be used to train AI models or something.
+
+## 17 — November 6–7, 2026 — Local AI as an advertising signal
+
+> No, I mean like from an advertising perspective, if we say that there's local AI, people would be more comfortable letting their, like using it to log their information
+
+## 18 — November 6–7, 2026 — Request to outline all proposed functionality
+
+> All right, I've listed all the functionalities on, based on the, the function part of this, let's call it the, the thought band for now. So list all of the things I've talked about for this product. And then yeah, just give me an outline of everything I've proposed
+
+---
+
+Note: This archive contains the verbatim user messages available in the source conversation. Dates for later messages are grouped approximately rather than presented as verified message timestamps. Assistant replies and assistant-invented suggestions are not included as user-authored proposals.
