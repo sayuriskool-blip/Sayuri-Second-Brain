@@ -85,3 +85,10 @@ document the parts that are my prompts that i wrote, because some of this is res
 ## User message 11
 
 [$github](app://connector_76869538009648d5b282a4bb21c3d157) create a repository called business ideas and inside it have a file with verbatim full list of everything that i have said in this conversation. do not include the ai parts from when i included chatgpt responses in my prompt
+
+
+---
+
+## User message 12 — Idea #8: Chronological Journaling App
+
+Okay, new idea, this idea is for a journaling app . It can be also connected to my idea about like the wristband thing. But basically I want the journaling app to have like a format so that like if I am talking about several days, like let's say I haven't journaled for the past two days. So I talk about everything from like the past two days. Then I would like say all that information and it would like sort it correctly because I would want it to be sorted by day or, and also find a way to show continuity between like if like something happens at like 12 a.m, maybe still like count it under like the day before that, but also show it on the page the next day, kind of grayed out, like up above. So maybe show it like some, maybe find a way to show everything as a timeline. And also when I'm talking and I, let's say I'm talking about something that happened at the end of the day but then I spontaneously remember something from earlier in the day, then I would want there, like the AI to be able to kind of show me like visually whether I want to like move that part of the journal like to it's in the correct place chronologically. And so it should be able to kind of like, like maybe like make a box around the text and like show an arrow where it would put it chronologically. And it would still keep it as my verbatim words but maybe just move it to there and then like kind of have like a little like subtle note that it was moved there because I was like talking out of order and I would want the journaling app to be focused on just, it would just keep everything in my words but just make everything easier to organize
