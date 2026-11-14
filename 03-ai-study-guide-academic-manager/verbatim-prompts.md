@@ -35,3 +35,9 @@ unrelated This is another addition to the schoolwork agent harness thing Part of
 ## Collapsible study-guide templates
 
 Is part of the study guides there should be different templates for study guides and an idea for one of them is to have it as like almost like a vocabulary list of like terms you need to know and then you can click them like a drop-down menu kind of and it expands and shows you like all of what the teacher has said about it like the teacher is assigned about it and it would branch out like a tree but you could also collapse it and just be able to have an overview of every single term that needs to be known
+
+---
+
+## Context-dependent memory marketing concept and original learning-location recall
+
+I want to add to the AI academic manager app idea. I want to add a possible marketing technique is to reference how the brain uses like, like context-based memory or situational memory where like when you like, when you remember information, you also like remember kind of the context surrounding it. So if you're trying to study for a test and you're trying to remember something that you previously learned, it would be helpful to be able to when like you can ask your AI chatbot on the app about that question and it could bring you to the exact worksheet and the exact like spot on the worksheet that you were writing on, like what you, when you like first like learned this or you first asked about this and understood it the first time. So not only are you able to see in your own words how you ended up like understanding it, you also get to see like exactly what part of the page you were on when you first asked a question about that topic. And by seeing that, you're seeing the same part of the page that you were seeing when you first thought about that piece of information. And so it links those two and it like strengthens the neural pathways or something and it makes it easier to remember and easier to study and review for a test
