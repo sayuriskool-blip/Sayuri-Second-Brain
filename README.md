@@ -12,6 +12,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 7 — Use Social Media Less | [07-use-social-media-less](07-use-social-media-less/verbatim-prompts.md) |
 | 8 — Chronological journaling app | [08-chronological-journaling-app](08-chronological-journaling-app/verbatim-prompts.md) |
 | 9 — Screenshot organizer (image-sourced) | [09-screenshot-organizer](09-screenshot-organizer/verbatim-prompts.md) |
+| 10 — AI PC task manager | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
