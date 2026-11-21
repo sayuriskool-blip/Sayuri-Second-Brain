@@ -15,6 +15,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 10 — AI PC task manager | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
 | 11 — Professor ratings course selection tool | [11-professor-ratings-course-selection](11-professor-ratings-course-selection/verbatim-prompts.md) |
 | 12 — Data-funded free clothing with tracking sensors | [12-data-funded-free-clothing](12-data-funded-free-clothing/verbatim-prompts.md) |
+| 13 — Photo calorie calculator | [13-photo-calorie-calculator](13-photo-calorie-calculator/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
