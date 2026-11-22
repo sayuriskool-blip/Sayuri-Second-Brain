@@ -22,3 +22,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
 The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root is retained as a historical source archive. The per-idea folders are the primary location for future prompts. Passages discussing multiple ideas have been separated without rewriting the user's wording. The preexisting Thought Band folder, including prompts from the separate Thought Band conversation, was preserved.
+
+## Side projects (not business ideas)
+
+- [USC Free Lyft Zone Map](side-projects/usc-free-lyft-zone-map/verbatim-prompts.md) — boundary address checker and optional boundary-dropoff plus walking time planner.
