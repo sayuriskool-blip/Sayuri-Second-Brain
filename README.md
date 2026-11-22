@@ -19,6 +19,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 14 — Modular interchangeable phone grip case | [14-modular-interchangeable-phone-grip-case](14-modular-interchangeable-phone-grip-case/verbatim-prompts.md) |
 | 16 — Calorie tracking app with weekly Home Screen widget | [16-calorie-tracking-widget-app](16-calorie-tracking-widget-app/verbatim-prompts.md) |
 | 17 — Portable private voice AI gadget | [17-portable-private-voice-ai-gadget](17-portable-private-voice-ai-gadget/verbatim-prompts.md) |
+| 18 — Multiple personalized TikTok feeds | [18-multiple-personalized-tiktok-feeds](18-multiple-personalized-tiktok-feeds/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
