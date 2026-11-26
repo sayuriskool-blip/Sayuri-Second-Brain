@@ -29,3 +29,4 @@ The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root
 ## Side projects (not business ideas)
 
 - [USC Free Lyft Zone Map](side-projects/usc-free-lyft-zone-map/verbatim-prompts.md) — boundary address checker and optional boundary-dropoff plus walking time planner.
+- [Reddit Consensus Statistics AI](side-projects/reddit-consensus-statistics-ai/verbatim-prompts.md) — model using Reddit forum posts to estimate consensus statistics.
