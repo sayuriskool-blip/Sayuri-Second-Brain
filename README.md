@@ -21,6 +21,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 17 — Portable private voice AI gadget | [17-portable-private-voice-ai-gadget](17-portable-private-voice-ai-gadget/verbatim-prompts.md) |
 | 18 — Multiple personalized TikTok feeds | [18-multiple-personalized-tiktok-feeds](18-multiple-personalized-tiktok-feeds/verbatim-prompts.md) |
 | 19 — AI YouTube clip regeneration | [19-ai-youtube-clip-regeneration](19-ai-youtube-clip-regeneration/verbatim-prompts.md) |
+| 20 — Heat-retaining microwave plate with insulated rim | [20-insulated-heat-retaining-microwave-plate](20-insulated-heat-retaining-microwave-plate/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
