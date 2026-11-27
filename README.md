@@ -22,6 +22,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 18 — Multiple personalized TikTok feeds | [18-multiple-personalized-tiktok-feeds](18-multiple-personalized-tiktok-feeds/verbatim-prompts.md) |
 | 19 — AI YouTube clip regeneration | [19-ai-youtube-clip-regeneration](19-ai-youtube-clip-regeneration/verbatim-prompts.md) |
 | 20 — Heat-retaining microwave plate with insulated rim | [20-insulated-heat-retaining-microwave-plate](20-insulated-heat-retaining-microwave-plate/verbatim-prompts.md) |
+| 21 — GamePigeon iMessage contact subscription | [21-gamepigeon-imessage-contact](21-gamepigeon-imessage-contact/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
