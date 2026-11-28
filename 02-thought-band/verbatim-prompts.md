@@ -85,3 +85,17 @@ Note: This archive contains the verbatim user messages available in the source c
 ## 20 — November 27, 2026 — 30-day shipped trial
 
 > Could do a 30 day free trial send people the band
+
+## 21 — November 27, 2026 — Health tracking, AI organization, and a time-spaced timeline (edited at user's request)
+
+*This entry is cleaned up rather than verbatim, as requested. Abandoned ideas and filler have been omitted.*
+
+I want Thought Band to maybe have the option to transmit information into Apple Health, but that would be much later down the line.
+
+I also want it to be able to track health and physical things. The AI should be good at sorting what I talk about according to how each user wants it organized.
+
+For example, if I'm recounting my day or describing what's happening in the moment, I might want that stored separately from entries about my feelings and symptoms. Or I might want those grouped together in certain cases. The AI agent should be able to sort the recordings afterward, and some entries should be able to appear in more than one category.
+
+Each day should be able to have as many separate transcribed entries as I want. I'm thinking of a vertical timeline, segmented by day, maybe with each day marked by a dot on a line. I can work out the exact UI later.
+
+The timeline should reflect the actual time between recordings through the spacing between entries. Two entries recorded three hours apart should appear farther apart than two entries recorded only a few minutes apart.
