@@ -81,3 +81,7 @@ Note: This archive contains the verbatim user messages available in the source c
 ## 19 — November 27, 2026 — Stay present without taking out your phone
 
 > Another thing to add to the the AI wearable, like the journaling wristband thingy, is like you can market it as like because you don't need your phone. Like if you're like in the middle of something or like having fun, like you don't have to leave the moment and pull out your phone to like make note of something
+
+## 20 — November 27, 2026 — 30-day shipped trial
+
+> Could do a 30 day free trial send people the band
