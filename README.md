@@ -35,3 +35,4 @@ The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root
 - [Reddit Consensus Statistics AI](side-projects/reddit-consensus-statistics-ai/verbatim-prompts.md) — model using Reddit forum posts to estimate consensus statistics.
 - [ChatGPT and Claude Conversation Widgets](side-projects/chat-conversation-home-screen-widgets/verbatim-prompts.md) — shortcuts to specific conversations from Home Screen widgets.
 - [AI Hardware Resource Monitor](side-projects/ai-hardware-resource-monitor/verbatim-prompts.md) — optional 24/7 or game-only low-overhead component monitoring, AI bottleneck detection and upgrade analysis; related to [AI PC Task Manager](10-ai-pc-task-manager/verbatim-prompts.md).
+- [AI Token Usage and Efficiency Monitor](side-projects/ai-token-usage-efficiency-monitor/verbatim-prompts.md) — monitor or estimate AI token usage, critique prompting efficiency, and audit skills and repeated workflows.
