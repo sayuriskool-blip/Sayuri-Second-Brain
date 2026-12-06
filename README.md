@@ -12,7 +12,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 7 — Use Social Media Less | [07-use-social-media-less](07-use-social-media-less/verbatim-prompts.md) |
 | 8 — Chronological journaling app | [08-chronological-journaling-app](08-chronological-journaling-app/verbatim-prompts.md) |
 | 9 — Screenshot organizer (image-sourced) | [09-screenshot-organizer](09-screenshot-organizer/verbatim-prompts.md) |
-| 10 — AI PC task manager | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
+| 10 — AI PC task manager (related to hardware monitor; separate for now) | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
 | 11 — Professor ratings course selection tool | [11-professor-ratings-course-selection](11-professor-ratings-course-selection/verbatim-prompts.md) |
 | 12 — Data-funded free clothing with tracking sensors | [12-data-funded-free-clothing](12-data-funded-free-clothing/verbatim-prompts.md) |
 | 13 — Photo calorie calculator | [13-photo-calorie-calculator](13-photo-calorie-calculator/verbatim-prompts.md) |
@@ -34,5 +34,5 @@ The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root
 - [USC Free Lyft Zone Map](side-projects/usc-free-lyft-zone-map/verbatim-prompts.md) — boundary address checker and optional boundary-dropoff plus walking time planner.
 - [Reddit Consensus Statistics AI](side-projects/reddit-consensus-statistics-ai/verbatim-prompts.md) — model using Reddit forum posts to estimate consensus statistics.
 - [ChatGPT and Claude Conversation Widgets](side-projects/chat-conversation-home-screen-widgets/verbatim-prompts.md) — shortcuts to specific conversations from Home Screen widgets.
-- [AI Hardware Resource Monitor](side-projects/ai-hardware-resource-monitor/verbatim-prompts.md) — optional 24/7 or game-only low-overhead component monitoring, AI bottleneck detection and upgrade analysis; related to [AI PC Task Manager](10-ai-pc-task-manager/verbatim-prompts.md).
+- [AI Hardware Resource Monitor](side-projects/ai-hardware-resource-monitor/verbatim-prompts.md) — optional 24/7 or game-only low-overhead component monitoring, AI bottleneck detection and upgrade analysis; related to [AI PC Task Manager](10-ai-pc-task-manager/verbatim-prompts.md). **Kept as separate idea folders within this repository for now; whether to combine them into one project remains undecided.**
 - [AI Token Usage and Efficiency Monitor](side-projects/ai-token-usage-efficiency-monitor/verbatim-prompts.md) — monitor or estimate AI token usage, critique prompting efficiency, and audit skills and repeated workflows.
