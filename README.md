@@ -34,3 +34,4 @@ The preexisting `business_ideas_verbatim_user_prompts.md` at the repository root
 - [USC Free Lyft Zone Map](side-projects/usc-free-lyft-zone-map/verbatim-prompts.md) — boundary address checker and optional boundary-dropoff plus walking time planner.
 - [Reddit Consensus Statistics AI](side-projects/reddit-consensus-statistics-ai/verbatim-prompts.md) — model using Reddit forum posts to estimate consensus statistics.
 - [ChatGPT and Claude Conversation Widgets](side-projects/chat-conversation-home-screen-widgets/verbatim-prompts.md) — shortcuts to specific conversations from Home Screen widgets.
+- [AI Hardware Resource Monitor](side-projects/ai-hardware-resource-monitor/verbatim-prompts.md) — optional 24/7 or game-only low-overhead component monitoring, AI bottleneck detection and upgrade analysis; related to [AI PC Task Manager](10-ai-pc-task-manager/verbatim-prompts.md).
