@@ -55,3 +55,9 @@ We would also have to note that when uploading homework as opposed to old exams 
 ## Expandable topic bars, question archetypes, and source-material examples — December 6, 2026
 
 And then also, individual, I meant to say, in the visual the way it's split up with the bars, you should be able to expand it above or below, kind of in columns, and see all the different question archetypes for each topic, and then if you click to expand each type, each question archetype, it should show examples, preferably as screenshots taken from class materials for problems.
+
+---
+
+## Optional LMS integration and automatic course material retrieval — December 6, 2026
+
+I would also want potentially an option for people to be able to directly connect like an API or MCP. I don't really know the difference between the two, but be able to connect it directly to the website so that the AI automatically downloads every class material of whatever the user says. So if the user says to download every homework, then it can just go do that for them, and if it's something like Brightspace and if there are login issues, for example with Duo authentication, then we would use something like unduo.
