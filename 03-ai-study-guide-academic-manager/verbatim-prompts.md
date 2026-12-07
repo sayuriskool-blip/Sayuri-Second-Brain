@@ -51,3 +51,7 @@ Add on to my Study Harness app website idea thing, add to it a feature where you
 ## Homework and notes completeness warning — December 6, 2026
 
 We would also have to note that when uploading homework as opposed to old exams or review packets, if it's uploading homework then in order to get a more accurate prediction or a prediction that's even accurate at all, actually they would have to submit every single piece of homework and notes to get a complete picture; otherwise the results will be skewed.
+
+## Expandable topic bars, question archetypes, and source-material examples — December 6, 2026
+
+And then also, individual, I meant to say, in the visual the way it's split up with the bars, you should be able to expand it above or below, kind of in columns, and see all the different question archetypes for each topic, and then if you click to expand each type, each question archetype, it should show examples, preferably as screenshots taken from class materials for problems.
