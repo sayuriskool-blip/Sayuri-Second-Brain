@@ -47,3 +47,7 @@ I want to add to the AI academic manager app idea. I want to add a possible mark
 ## Historical exam and homework pattern analysis — December 6, 2026
 
 Add on to my Study Harness app website idea thing, add to it a feature where you can upload a lot of past exams, and the AI will analyze the type of questions that are most frequent. Then we'll give you percentages, estimates on how likely each topic is to be on the exam, and predict what proportion of the exam will be dedicated to which topic. It should also take into account how old the exams are, because this assumes the teacher provides historical exams that were used in the past. It should also be able to do the same thing if you upload all of your homework, seeing common patterns and being able to predict those percentages. It should also be able to identify different archetypes of questions under each topic and list the different types of questions that are possible for each topic. I would want this information to be presented with visuals.
+
+## Homework and notes completeness warning — December 6, 2026
+
+We would also have to note that when uploading homework as opposed to old exams or review packets, if it's uploading homework then in order to get a more accurate prediction or a prediction that's even accurate at all, actually they would have to submit every single piece of homework and notes to get a complete picture; otherwise the results will be skewed.
