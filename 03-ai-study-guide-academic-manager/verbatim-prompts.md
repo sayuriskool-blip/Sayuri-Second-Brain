@@ -67,3 +67,9 @@ I would also want potentially an option for people to be able to directly connec
 ## Tutoring-led software adoption and word-of-mouth marketing — December 6, 2026
 
 Oh, and as an idea to market this, I could start doing tutoring and require the students to use my software in order to organize everything, and it would hopefully be recommended to other people and stuff too.
+
+---
+
+## Tutoring student access, paid subscriptions, and a one-week trial — December 7, 2026
+
+In addition to that, I could have tutoring students get a free subscription to it. But other students have to pay for a subscription But could do one week free trial
