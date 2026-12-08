@@ -24,6 +24,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 20 — Heat-retaining microwave plate with insulated rim | [20-insulated-heat-retaining-microwave-plate](20-insulated-heat-retaining-microwave-plate/verbatim-prompts.md) |
 | 21 — GamePigeon iMessage contact subscription | [21-gamepigeon-imessage-contact](21-gamepigeon-imessage-contact/verbatim-prompts.md) |
 | 22 — Custom 3D-printed vaporizer case inserts | [22-custom-3d-printed-vaporizer-case-inserts](22-custom-3d-printed-vaporizer-case-inserts/verbatim-prompts.md) |
+| 23 — AI Instagram engagement and interest insights | [23-instagram-engagement-insights](23-instagram-engagement-insights/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
