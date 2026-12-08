@@ -73,3 +73,9 @@ Oh, and as an idea to market this, I could start doing tutoring and require the 
 ## Tutoring student access, paid subscriptions, and a one-week trial — December 7, 2026
 
 In addition to that, I could have tutoring students get a free subscription to it. But other students have to pay for a subscription But could do one week free trial
+
+---
+
+## Color-coded learning breakthroughs and dependent notes — December 8, 2026
+
+Add this idea to the AI study harness GitHub repository. There can be preset colors designated to color code notes so that after a student asks ChatGPT a question, they can write in red what they learned that they didn't know and then everything that comes after that is based off of like everything that they now know how to do just because they were told that one thing, like for example a formula. Everything that comes next should be written in orange or like, and the student can choose to change the colors, but those should be the default
