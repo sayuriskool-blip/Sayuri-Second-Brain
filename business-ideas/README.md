@@ -26,6 +26,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 22 — Custom 3D-printed vaporizer case inserts | [22-custom-3d-printed-vaporizer-case-inserts](22-custom-3d-printed-vaporizer-case-inserts/verbatim-prompts.md) |
 | 23 — AI Instagram engagement and interest insights | [23-instagram-engagement-insights](23-instagram-engagement-insights/verbatim-prompts.md) |
 | 24 — AI shopping optimizer with savings guarantee (business or side project undecided) | [24-ai-shopping-savings-guarantee](24-ai-shopping-savings-guarantee/verbatim-prompts.md) |
+| 25 — Free-until-you-keep-it AI service for businesses | [25-free-until-you-keep-ai-business-service](25-free-until-you-keep-ai-business-service/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
