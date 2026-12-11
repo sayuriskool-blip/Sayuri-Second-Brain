@@ -9,6 +9,7 @@ This repo is Sayuri's second brain. It is private and text-only.
 ## Writing
 - `business-ideas/`: record Sayuri's own words verbatim, in chronological order. Don't add AI-generated suggestions or replies. New idea → new numbered folder with `verbatim-prompts.md`, and a row in `business-ideas/README.md`.
 - `ai-learning/`: when something on `to-learn.md` is learned, move it to `learned.md` with the date and a one-line takeaway. New wants go in `want-to-do.md`.
+- Item format in `to-learn.md` and `want-to-do.md`: `- [ ] **Title** — one-sentence description. [Research ↗](link)` (use `Plan it ↗` in `want-to-do.md`). The link is `https://claude.ai/new?q=` plus a URL-encoded prompt that carries the details and context, so the bullet itself stays brief. Learning prompts ask to search first and end with a one-line takeaway; build prompts ask to search for existing tools before suggesting anything be built.
 - `inbox.md`: quick captures. When sorting, move each item to the right folder and delete it from the inbox.
 - When adding a new top-level folder, add a row to the index in `README.md`.
 - Keep files short and scannable. Prefer editing an existing line over appending duplicates.
