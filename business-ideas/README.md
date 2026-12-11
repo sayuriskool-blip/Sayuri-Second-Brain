@@ -1,0 +1,41 @@
+# Business Ideas
+
+Each business idea has its own folder containing `verbatim-prompts.md`: the user's original wording in chronological order. ChatGPT-generated replies and suggestions are excluded, including assistant responses pasted into a user message.
+
+| Idea | Verbatim prompts |
+|---|---|
+| 1 — AI-agent website optimization | [01-ai-agent-website-optimization](01-ai-agent-website-optimization/verbatim-prompts.md) |
+| 2 — Thought Band / wearable AI voice recorder | [02-thought-band](02-thought-band/verbatim-prompts.md) |
+| 3 — Personalized AI study guide & academic manager | [03-ai-study-guide-academic-manager](03-ai-study-guide-academic-manager/verbatim-prompts.md) |
+| 4 — In-store pharmacy product comparison kiosk | [04-pharmacy-product-comparison-kiosk](04-pharmacy-product-comparison-kiosk/verbatim-prompts.md) |
+| 6 — Speech-assisted handwriting recognition | [06-goodnotes-speech-assisted-handwriting](06-goodnotes-speech-assisted-handwriting/verbatim-prompts.md) |
+| 7 — Use Social Media Less | [07-use-social-media-less](07-use-social-media-less/verbatim-prompts.md) |
+| 8 — Chronological journaling app | [08-chronological-journaling-app](08-chronological-journaling-app/verbatim-prompts.md) |
+| 9 — Screenshot organizer (image-sourced) | [09-screenshot-organizer](09-screenshot-organizer/verbatim-prompts.md) |
+| 10 — AI PC task manager (related to hardware monitor; separate for now) | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
+| 11 — Professor ratings course selection tool | [11-professor-ratings-course-selection](11-professor-ratings-course-selection/verbatim-prompts.md) |
+| 12 — Data-funded free clothing with tracking sensors | [12-data-funded-free-clothing](12-data-funded-free-clothing/verbatim-prompts.md) |
+| 13 — Photo calorie calculator | [13-photo-calorie-calculator](13-photo-calorie-calculator/verbatim-prompts.md) |
+| 14 — Modular interchangeable phone grip case | [14-modular-interchangeable-phone-grip-case](14-modular-interchangeable-phone-grip-case/verbatim-prompts.md) |
+| 16 — Calorie tracking app with weekly Home Screen widget | [16-calorie-tracking-widget-app](16-calorie-tracking-widget-app/verbatim-prompts.md) |
+| 17 — Portable private voice AI gadget | [17-portable-private-voice-ai-gadget](17-portable-private-voice-ai-gadget/verbatim-prompts.md) |
+| 18 — Multiple personalized TikTok feeds | [18-multiple-personalized-tiktok-feeds](18-multiple-personalized-tiktok-feeds/verbatim-prompts.md) |
+| 19 — AI YouTube clip regeneration | [19-ai-youtube-clip-regeneration](19-ai-youtube-clip-regeneration/verbatim-prompts.md) |
+| 20 — Heat-retaining microwave plate with insulated rim | [20-insulated-heat-retaining-microwave-plate](20-insulated-heat-retaining-microwave-plate/verbatim-prompts.md) |
+| 21 — GamePigeon iMessage contact subscription | [21-gamepigeon-imessage-contact](21-gamepigeon-imessage-contact/verbatim-prompts.md) |
+| 22 — Custom 3D-printed vaporizer case inserts | [22-custom-3d-printed-vaporizer-case-inserts](22-custom-3d-printed-vaporizer-case-inserts/verbatim-prompts.md) |
+| 23 — AI Instagram engagement and interest insights | [23-instagram-engagement-insights](23-instagram-engagement-insights/verbatim-prompts.md) |
+| 24 — AI shopping optimizer with savings guarantee (business or side project undecided) | [24-ai-shopping-savings-guarantee](24-ai-shopping-savings-guarantee/verbatim-prompts.md) |
+
+Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
+
+The preexisting `business_ideas_verbatim_user_prompts.md` in this folder is retained as a historical source archive. The per-idea folders are the primary location for future prompts. Passages discussing multiple ideas have been separated without rewriting the user's wording. The preexisting Thought Band folder, including prompts from the separate Thought Band conversation, was preserved.
+
+## Side projects (not business ideas)
+
+- [USC Free Lyft Zone Map](side-projects/usc-free-lyft-zone-map/verbatim-prompts.md) — boundary address checker and optional boundary-dropoff plus walking time planner.
+- [Reddit Consensus Statistics AI](side-projects/reddit-consensus-statistics-ai/verbatim-prompts.md) — model using Reddit forum posts to estimate consensus statistics.
+- [ChatGPT and Claude Conversation Widgets](side-projects/chat-conversation-home-screen-widgets/verbatim-prompts.md) — shortcuts to specific conversations from Home Screen widgets.
+- [AI Hardware Resource Monitor](side-projects/ai-hardware-resource-monitor/verbatim-prompts.md) — optional 24/7 or game-only low-overhead component monitoring, AI bottleneck detection and upgrade analysis; related to [AI PC Task Manager](10-ai-pc-task-manager/verbatim-prompts.md). **Kept as separate idea folders within this repository for now; whether to combine them into one project remains undecided.**
+- [AI Token Usage and Efficiency Monitor](side-projects/ai-token-usage-efficiency-monitor/verbatim-prompts.md) — monitor or estimate AI token usage, critique prompting efficiency, and audit skills and repeated workflows.
+- [Low-cost AI startup resources (screenshot-sourced)](side-projects/low-cost-ai-startup-resources-screenshot/source-notes.md) — third-party discussion about low-cost AI plans and reused hardware, with an on-screen reference to an AI document management startup; intended focus not fully specified.

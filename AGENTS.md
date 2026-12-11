@@ -1,0 +1,20 @@
+# Instructions for AI agents
+
+This repo is Sayuri's second brain. It is private and text-only.
+
+## Reading
+- Start from `README.md`. Open only the folder relevant to the task; each folder has its own `README.md` index.
+- Don't read the whole repo to answer a narrow question.
+
+## Writing
+- `business-ideas/`: record Sayuri's own words verbatim, in chronological order. Don't add AI-generated suggestions or replies. New idea → new numbered folder with `verbatim-prompts.md`, and a row in `business-ideas/README.md`.
+- `ai-learning/`: when something on `to-learn.md` is learned, move it to `learned.md` with the date and a one-line takeaway. New wants go in `want-to-do.md`.
+- `inbox.md`: quick captures. When sorting, move each item to the right folder and delete it from the inbox.
+- When adding a new top-level folder, add a row to the index in `README.md`.
+- Keep files short and scannable. Prefer editing an existing line over appending duplicates.
+
+## Never store here
+Passwords, API keys, tokens, ID numbers or account numbers. Everything in this repo may be sent to whichever AI reads it.
+
+## Code
+No code in this repo. An idea that becomes real code gets its own repo; link to it from the idea's folder.
