@@ -118,3 +118,7 @@ The timeline should reflect the actual time between recordings through the spaci
 ## 25 — December 12, 2026 — Considering reSpeaker Clip and voice AI
 
 > Okay, so right now I'm leaning towards going with the reSpeaker Clip. So update my GitHub with this information in the appropriate repository. And then also I have a question. Would I be able to use this clip to like communicate with AI similar to like a Muse Charm?
+
+## 26 — December 12, 2026 — Choosing reSpeaker over Omi
+
+> I don't want to use OMI. I guess I'll use Respeaker
