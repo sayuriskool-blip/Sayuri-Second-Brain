@@ -99,3 +99,22 @@ For example, if I'm recounting my day or describing what's happening in the mome
 Each day should be able to have as many separate transcribed entries as I want. I'm thinking of a vertical timeline, segmented by day, maybe with each day marked by a dot on a line. I can work out the exact UI later.
 
 The timeline should reflect the actual time between recordings through the spacing between entries. Two entries recorded three hours apart should appear farther apart than two entries recorded only a few minutes apart.
+
+
+## 22 — December 2026 — Personal use rather than selling
+
+> I've decided that I don't care about selling this to other people for now. So I just need a solution that would work just for me. I'd want to be able to track my sleep and also be able to record thoughts for my journaling app and just other like thoughts in general
+
+## 23 — December 2026 — GitHub as the intermediate storage
+
+> I wouldn't necessarily need to integrate the device with my app directly. I could just have the device sync with like a GitHub repository or something. And then the app, whenever I open the app, loads it from there
+
+## 24 — December 2026 — Syncing when back home
+
+> At this point, should I just get an ESP. I’m OK with it. Only automatically syncing when I’m within range of my always on computer because my always on computer is at home so at the end of each day it’ll probably be sinking at least once
+
+> My always on computer is a Mac
+
+## 25 — December 12, 2026 — Considering reSpeaker Clip and voice AI
+
+> Okay, so right now I'm leaning towards going with the reSpeaker Clip. So update my GitHub with this information in the appropriate repository. And then also I have a question. Would I be able to use this clip to like communicate with AI similar to like a Muse Charm?
