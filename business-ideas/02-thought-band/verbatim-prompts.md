@@ -122,3 +122,9 @@ The timeline should reflect the actual time between recordings through the spaci
 ## 26 — December 12, 2026 — Choosing reSpeaker over Omi
 
 > I don't want to use OMI. I guess I'll use Respeaker
+
+## 27 — December 12, 2026 — Open-source alternatives to reSpeaker Clip (conversation lookup)
+
+> Now that I think about it, they're probably is a fully open sourced alternative that's just as good or honestly even better than the ReSpeaker Clip just because this seems like a pretty common thing that people would want
+
+> Put a link to this conversation in the GitHub repository so I can come back to this
