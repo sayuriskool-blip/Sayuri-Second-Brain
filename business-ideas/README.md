@@ -29,6 +29,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 25 — Free-until-you-keep-it AI service for businesses | [25-free-until-you-keep-ai-business-service](25-free-until-you-keep-ai-business-service/verbatim-prompts.md) |
 | 26 — App for seniors (details in a ChatGPT conversation) | [26-app-for-seniors](26-app-for-seniors/verbatim-prompts.md) |
 | 27 — Lazily: hotkey + voice computer control (free open-source version plus paid release) | [27-lazily](27-lazily/verbatim-prompts.md) |
+| 28 — Inner-wrist camera for discreet tracking (standalone or integration TBD) | [28-wrist-camera-fitness-wearable](28-wrist-camera-fitness-wearable/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number.
 
