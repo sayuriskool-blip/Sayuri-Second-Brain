@@ -2,6 +2,10 @@
 
 This file preserves the user's original wording from the conversation about the wearable AI voice recorder / Thought Band, in chronological order. Prompts are transcribed as visible, without grammar corrections or paraphrasing. Responses by the assistant are excluded. Dates are approximate conversation dates where known.
 
+
+
+**Current working consideration (December 13, 2026): [Amazfit Bip 6](#28--december-13-2026--current-working-consideration-amazfit-bip-6-custom-iphone-journaling-app-wireless-transfer).** Earlier entries are historical.
+
 ## 1 — October 29, 2026 — Initial concept
 
 > Add to my business ideas list a wearable AI voice recorder that is, that you just press one button and it starts recording, and then you unpress the button and it stops recording, and you can market it to ADHD or mental health and say and cite a study that shows that people with ADHD struggle with there are more steps to initiate a task. And so by doing this, it would help them work better with their psychiatrists and log information right away and not procrastinate it and thus lead to better treatment.
@@ -128,3 +132,23 @@ The timeline should reflect the actual time between recordings through the spaci
 > Now that I think about it, they're probably is a fully open sourced alternative that's just as good or honestly even better than the ReSpeaker Clip just because this seems like a pretty common thing that people would want
 
 > Put a link to this conversation in the GitHub repository so I can come back to this
+
+## 28 — December 13, 2026 — Current working consideration: Amazfit Bip 6, custom iPhone journaling app, wireless transfer
+
+*Current working consideration supersedes earlier hardware preferences; earlier research is retained. Related project: [Chronological Journaling App](../08-chronological-journaling-app/verbatim-prompts.md).*
+
+> Ok what if it doesn’t have to auto go to GitHub I wanna order something Amazon
+
+> Cheaper
+
+> What about something with sleep tracking built in
+
+> Could the audio uploading be made automatic through repeated scheduled task by Claude that runs on the always-on Mac computer via remote control to a custom server that would send it to GitHub
+
+> I wouldn't mind initiating the transfer on the watch
+
+> Sorry, I'm so if I got the Amazon one, then it would be able to potentially work if I made a custom app
+
+> I think, okay about having a custom app on the watch. I mean, I guess that would be cool for like a journaling app UI, but I meant more like connecting to like a custom app on the phone
+
+> Okay, so this sounds like a good solution that I think we've landed on. So go back into the business ideas repository and get rid of the other stuff and put this in in its place. Or actually don't get rid of the other stuff. Just put this in as what we are using as the working consideration. And then give me a handoff prompt to continue this in Claude with, doesn't need context about the other stuff that we considered. Just like this and the requirements of what I need. And about the journaling app and refer it to look at the GitHub repositories for the thought band
