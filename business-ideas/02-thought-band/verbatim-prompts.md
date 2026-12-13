@@ -6,6 +6,8 @@ This file preserves the user's original wording from the conversation about the 
 
 **Current working consideration (December 13, 2026): [Amazfit Bip 6](#28--december-13-2026--current-working-consideration-amazfit-bip-6-custom-iphone-journaling-app-wireless-transfer).** Earlier entries are historical.
 
+**Code:** [sayuriskool-blip/thought-band](https://github.com/sayuriskool-blip/thought-band) (private) — Bip 6 recorder app, phone relay and Mac server; plan and test status in `docs/PLAN.md`.
+
 ## 1 — October 29, 2026 — Initial concept
 
 > Add to my business ideas list a wearable AI voice recorder that is, that you just press one button and it starts recording, and then you unpress the button and it stops recording, and you can market it to ADHD or mental health and say and cite a study that shows that people with ADHD struggle with there are more steps to initiate a task. And so by doing this, it would help them work better with their psychiatrists and log information right away and not procrastinate it and thus lead to better treatment.
