@@ -137,7 +137,7 @@ The timeline should reflect the actual time between recordings through the spaci
 
 ## 28 — December 13, 2026 — Current working consideration: Amazfit Bip 6, custom iPhone journaling app, wireless transfer
 
-*Current working consideration supersedes earlier hardware preferences; earlier research is retained. Related project: [Chronological Journaling App](../08-chronological-journaling-app/verbatim-prompts.md).*
+*Current working consideration supersedes earlier hardware preferences; earlier research is retained. Related project: [Chronological Journaling App](../journaling-app/verbatim-prompts.md).*
 
 > Ok what if it doesn’t have to auto go to GitHub I wanna order something Amazon
 
