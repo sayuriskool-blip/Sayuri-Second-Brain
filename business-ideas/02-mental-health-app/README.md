@@ -5,7 +5,7 @@ Two connected ideas, kept as separate pages so each keeps its own history in Say
 | Part | What it is | Verbatim prompts |
 |---|---|---|
 | Thought Band | One-press wearable that records thoughts (formerly idea #2) | [thought-band](thought-band/verbatim-prompts.md) |
-| Chronological journaling app | App that sorts spoken journal entries onto a timeline (formerly idea #8) | [journaling-app](journaling-app/verbatim-prompts.md) |
+| Chronological journaling app | App that sorts spoken journal entries onto a timeline, with "days since" timers, a statistics page and Apple Health / Thought Band links (formerly idea #8) | [journaling-app](journaling-app/verbatim-prompts.md) |
 
 **How they connect:** Thought Band records the thoughts that go into the journaling app ("record thoughts for my journaling app", Thought Band entry 22), and the journaling app idea says "It can be also connected to my idea about like the wristband thing."
 
