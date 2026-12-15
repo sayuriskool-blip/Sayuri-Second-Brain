@@ -14,7 +14,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 10 — AI PC task manager (related to hardware monitor; separate for now) | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
 | 11 — Professor ratings course selection tool | [11-professor-ratings-course-selection](11-professor-ratings-course-selection/verbatim-prompts.md) |
 | 12 — Data-funded free clothing with tracking sensors | [12-data-funded-free-clothing](12-data-funded-free-clothing/verbatim-prompts.md) |
-| 13 — Macro Band: wrist camera, laser and fold-out food scale for the most accurate calorie estimates (fitness spin-off of Thought Band; merges 13, 16 and 28) | [Macro Band](13-macro-band/verbatim-prompts.md) |
+| 13 — Fitness Inventions: wrist camera, laser and fold-out food scale for the most accurate calorie estimates (fitness spin-off of Thought Band; merges 13, 16 and 28) | [Fitness Inventions](13-fitness-inventions/verbatim-prompts.md) |
 | 14 — Modular interchangeable phone grip case | [14-modular-interchangeable-phone-grip-case](14-modular-interchangeable-phone-grip-case/verbatim-prompts.md) |
 | 17 — Portable private voice AI gadget | [17-portable-private-voice-ai-gadget](17-portable-private-voice-ai-gadget/verbatim-prompts.md) |
 | 18 — Multiple personalized TikTok feeds | [18-multiple-personalized-tiktok-feeds](18-multiple-personalized-tiktok-feeds/verbatim-prompts.md) |
@@ -29,7 +29,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 27 — Lazily: hotkey + voice computer control (free open-source version plus paid release) | [27-lazily](27-lazily/verbatim-prompts.md) |
 | 29 — Fitness avatar with muscle growth, atrophy simulation and multiplayer | [29-fitness-avatar-muscle-growth-simulator](29-fitness-avatar-muscle-growth-simulator/verbatim-prompts.md) |
 
-Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number. Idea #8 (chronological journaling app) now lives under [Mental health app](02-mental-health-app/README.md) with Thought Band. Ideas #16 (calorie tracking app) and #28 (inner-wrist camera) now live under [Macro Band](13-macro-band/verbatim-prompts.md) with #13.
+Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number. Idea #8 (chronological journaling app) now lives under [Mental health app](02-mental-health-app/README.md) with Thought Band. Ideas #16 (calorie tracking app) and #28 (inner-wrist camera) now live under [Fitness Inventions](13-fitness-inventions/verbatim-prompts.md) with #13.
 
 The preexisting `business_ideas_verbatim_user_prompts.md` in this folder is retained as a historical source archive. The per-idea folders are the primary location for future prompts. Passages discussing multiple ideas have been separated without rewriting the user's wording. The preexisting Thought Band folder, including prompts from the separate Thought Band conversation, was preserved and now sits at `02-mental-health-app/thought-band/`.
 

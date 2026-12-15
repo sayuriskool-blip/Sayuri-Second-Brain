@@ -1,3 +1,3 @@
 # Photo Calorie Calculator
 
-Merged into [Macro Band](../13-macro-band/verbatim-prompts.md) on December 14, 2026. The original text is kept there word for word.
+Merged into [Fitness Inventions](../13-fitness-inventions/verbatim-prompts.md) on December 14, 2026. The original text is kept there word for word.

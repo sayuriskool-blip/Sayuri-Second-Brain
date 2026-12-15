@@ -1,4 +1,4 @@
-# Macro Band — Claude's notes (not Sayuri's ideas)
+# Fitness Inventions — Claude's notes (not Sayuri's ideas)
 
 These are Claude's replies and research from the December 14, 2026 conversation, kept here because Sayuri asked to save "all the stuff we just talked about." They are suggestions to check, not decisions. Sayuri's own words are in [verbatim-prompts.md](verbatim-prompts.md).
 

@@ -1,6 +1,6 @@
-# Macro Band — Verbatim User Prompts
+# Fitness Inventions — Verbatim User Prompts
 
-**Working name:** Macro Band (for now). A fitness spin-off of [Thought Band](../02-mental-health-app/thought-band/verbatim-prompts.md), pitched as the world's most accurate calorie estimator.
+**Name:** Fitness Inventions (called Macro Band until December 14, 2026). Started as a fitness spin-off of [Thought Band](../02-mental-health-app/thought-band/verbatim-prompts.md), pitched as the world's most accurate calorie estimator.
 
 Merged on December 14, 2026 from former ideas 13 (Photo calorie calculator), 16 (Calorie tracking app with weekly widget) and 28 (Inner-wrist camera for discreet tracking). Their text is kept word for word below, in date order. Claude's replies and research from the December 14 conversation are kept separately in [claude-notes.md](claude-notes.md).
 
@@ -36,7 +36,7 @@ This idea is potentially standalone, potentially a part of, could be integrated 
 
 And also the next to the camera, it could project like a laser that tells how far away the object is. And you can use an AI algorithm to take the distance and then calculate and like be able to take into account the curvature of the camera used. And also whatever else geometry, whatever the fuck, so you can calculate the relative sizes as accurately as possible
 
-## December 14, 2026 — Macro Band: fitness spin-off of Thought Band
+## December 14, 2026 — Fitness band: spin-off of Thought Band
 
 *Sayuri's messages from the Dec 14 evening conversation, word for word, in order. Claude's replies are in [claude-notes.md](claude-notes.md).*
 
@@ -61,3 +61,5 @@ And also the next to the camera, it could project like a laser that tells how fa
 > merge those three into one repository, and then add all the stuff we just talked about and call it macro band for now.
 
 > is there anything like a tablecloth that works as a scale? Like something that is like a mouse pad, but weighs stuff. Or maybe could even make a plate that, or like a food scale disguised as a plate. And they could scrape each food onto that plate individually, and it would be easy to weigh each food that way.
+
+> No, I meant talk about everything related to the macro band and all the calorie tracking stuff. Like, basically, also rename the macro band repository to just macro or just rename it to fitness inventions, or actually rename it to fitness inventions.
