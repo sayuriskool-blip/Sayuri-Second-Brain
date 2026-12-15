@@ -29,6 +29,11 @@ These are Claude's replies and research from the December 14, 2026 conversation,
 - Sell the band near cost plus a monthly subscription, like Whoop.
 - Lab-testing every restaurant isn't practical (a few hundred dollars per dish, unverified figure), but lab-testing a few hundred dishes would give true answers to check scans against and back up a "most accurate" claim.
 
+## Tablecloth, mat or plate scale (unverified)
+- SmartPlate (around 2015) was a divided plate with weight sensors and cameras; unclear whether it's still sold.
+- Thin pressure mats drift and read poorly at food weights; only concept designs were found for an ultra-thin food scale.
+- A rigid plate can hold a normal, accurate weight sensor, but it's a separate thing to carry, so it's less discreet than the band.
+
 ## Has it been done? (Dec 14 search; check before relying on it)
 - Patent filings exist for a smartwatch with a food-imaging part and a wrist sensor that reads food with light; no product found. A 2016 paper argued for watch-based diet tracking.
 - SnapCalorie uses a phone's depth sensor for portion size (not verified in depth).

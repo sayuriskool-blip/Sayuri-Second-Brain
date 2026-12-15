@@ -59,3 +59,5 @@ And also the next to the camera, it could project like a laser that tells how fa
 > Is there already product that's like just a discrete scale, a food scale, marketed for bodybuilders?
 
 > merge those three into one repository, and then add all the stuff we just talked about and call it macro band for now.
+
+> is there anything like a tablecloth that works as a scale? Like something that is like a mouse pad, but weighs stuff. Or maybe could even make a plate that, or like a food scale disguised as a plate. And they could scrape each food onto that plate individually, and it would be easy to weigh each food that way.
