@@ -1,5 +1,3 @@
-# Photo Calorie Calculator — Verbatim User Prompts
+# Photo Calorie Calculator
 
-## Original idea — November 20, 2026
-
-New idea: most accurate calorie calculator from photo
+Merged into [Macro Band](../13-macro-band/verbatim-prompts.md) on December 14, 2026. The original text is kept there word for word.
