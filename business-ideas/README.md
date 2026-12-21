@@ -29,7 +29,8 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 27 — Lazily: hotkey + voice computer control (free open-source version plus paid release) | [27-lazily](27-lazily/verbatim-prompts.md) |
 | 29 — Fitness avatar with muscle growth, atrophy simulation and multiplayer | [29-fitness-avatar-muscle-growth-simulator](29-fitness-avatar-muscle-growth-simulator/verbatim-prompts.md) |
 | 30 — AI insurance adjusting with Barlow | [30-barlow-ai-insurance-adjusting](30-barlow-ai-insurance-adjusting/verbatim-prompts.md) |
-| 31 — PDF book flip reader: upload a book PDF and read it like an EPUB, smooth with page flipping | [31-pdf-book-flip-reader](31-pdf-book-flip-reader/verbatim-prompts.md) |
+| 31 — PDF book flip reader: upload a book PDF and read it like an EPUB, smooth with page flipping (app or website, with a library of uploaded books) | [31-pdf-book-flip-reader](31-pdf-book-flip-reader/verbatim-prompts.md) |
+| 32 — AI free stuff finder: website (or series of websites, or a skill using local AI) whose AI finds free versions of things and knows freemediaheckyea and similar | [32-ai-free-stuff-finder](32-ai-free-stuff-finder/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number. Idea #8 (chronological journaling app) now lives under [Mental health app](02-mental-health-app/README.md) with Thought Band. Ideas #16 (calorie tracking app) and #28 (inner-wrist camera) now live under [Fitness Inventions](13-fitness-inventions/verbatim-prompts.md) with #13.
 
