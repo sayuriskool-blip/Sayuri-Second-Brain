@@ -79,3 +79,9 @@ In addition to that, I could have tutoring students get a free subscription to i
 ## Color-coded learning breakthroughs and dependent notes — December 8, 2026
 
 Add this idea to the AI study harness GitHub repository. There can be preset colors designated to color code notes so that after a student asks ChatGPT a question, they can write in red what they learned that they didn't know and then everything that comes after that is based off of like everything that they now know how to do just because they were told that one thing, like for example a formula. Everything that comes next should be written in orange or like, and the student can choose to change the colors, but those should be the default
+
+---
+
+## ADHD task initiation: concrete first step from all assignment materials — December 21, 2026
+
+add to my study agent harness idea, part of like advertising, or maybe even a completely separate product altogether, since I know like people don't tend to like products that have a ton of different uses. Anyways, the idea is talking about how ADHD, like task initiation problems, a lot of it is that they just need to do the first step, but doing the first step is difficult, and it's made even worse when there is uncertainty about the task that is needed to be done, because a lot of times it's a lot easier to do it if it's something that you already know exactly what you have to do for. So like part of the AI study harness or whatever is like able to gather everything about like a certain assignment, like everything from Brightspace or whatever, every single material, read through every rubric thing, and it'll be able to give you the first concrete first step and like guide you through exactly what you have to do, so you never have to like question or anything.
