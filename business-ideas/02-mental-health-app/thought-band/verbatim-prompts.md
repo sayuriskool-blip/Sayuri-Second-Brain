@@ -154,3 +154,7 @@ The timeline should reflect the actual time between recordings through the spaci
 > I think, okay about having a custom app on the watch. I mean, I guess that would be cool for like a journaling app UI, but I meant more like connecting to like a custom app on the phone
 
 > Okay, so this sounds like a good solution that I think we've landed on. So go back into the business ideas repository and get rid of the other stuff and put this in in its place. Or actually don't get rid of the other stuff. Just put this in as what we are using as the working consideration. And then give me a handoff prompt to continue this in Claude with, doesn't need context about the other stuff that we considered. Just like this and the requirements of what I need. And about the journaling app and refer it to look at the GitHub repositories for the thought band
+
+## 29 — December 21, 2026 — Name idea "Polar" and marketing to parents of mentally ill kids
+
+> Add idea to the stop band. First of all, a name idea could be to call it polar, like as in like bipolar, or unipolar, like unipolar depression, or like bipolar depression. And a marketing angle could be to parents of mentally ill kids. Show it as something that is like one of a kind, and it's like can also like show the parents like a live knowledge graph, I guess, of how their kid's doing or whatever.
