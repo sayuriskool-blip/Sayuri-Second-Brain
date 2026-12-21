@@ -1,4 +1,4 @@
-# Why I Want to Work with AI
+# Sayuri context for agent
 
 Placeholder. The full text is kept in the private repo [temp-priv](https://github.com/sayuriskool-blip/temp-priv/tree/main/why-i-want-to-work-with-ai) for now. The info here would be info for an agent to read, so it knows what kinds of tasks Sayuri likes and dislikes and what types of things Sayuri would want to automate or build on.
 
