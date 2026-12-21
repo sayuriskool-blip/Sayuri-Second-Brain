@@ -31,6 +31,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 30 — AI insurance adjusting with Barlow | [30-barlow-ai-insurance-adjusting](30-barlow-ai-insurance-adjusting/verbatim-prompts.md) |
 | 31 — PDF book flip reader: upload a book PDF and read it like an EPUB, smooth with page flipping (app or website, with a library of uploaded books) | [31-pdf-book-flip-reader](31-pdf-book-flip-reader/verbatim-prompts.md) |
 | 32 — AI free stuff finder: website (or series of websites, or a skill using local AI) whose AI finds free versions of things and knows freemediaheckyea and similar | [32-ai-free-stuff-finder](32-ai-free-stuff-finder/verbatim-prompts.md) |
+| 33 — Automated meme coins for popular open-source GitHub repos, linking the repo owner, with stop-loss safeguards | [33-automated-github-meme-coins](33-automated-github-meme-coins/verbatim-prompts.md) |
 
 Idea #5 is not present in the available original conversation archive; no idea was invented to fill the number. Idea #8 (chronological journaling app) now lives under [Mental health app](02-mental-health-app/README.md) with Thought Band. Ideas #16 (calorie tracking app) and #28 (inner-wrist camera) now live under [Fitness Inventions](13-fitness-inventions/verbatim-prompts.md) with #13.
 
