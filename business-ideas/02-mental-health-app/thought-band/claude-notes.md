@@ -4,7 +4,7 @@ Competitor and evidence research by Claude, December 22, 2026. Not Sayuri's word
 
 ## Main finding
 
-"Quick voice notes plus early warning for bipolar episodes" is mostly taken. **MindNumbers** already combines voice, sleep and change alerts for bipolar. What still looks open is narrower: quick thoughts kept in the user's exact words, lined up with sleep and mood over time.
+**MindNumbers** already combines voice, sleep and change alerts for bipolar, so voice notes plus a warning isn't new by itself. The fuller idea in entries 30–32 does look open: no product found also combines medication-aware alerts, a personal model, quick thoughts kept in the user's exact words, and medical clearance. See [How the full idea compares](#how-the-full-idea-compares-entries-3032).
 
 Early warning first appears in entry 30 (December 22, 2026); see [Early warning design](#early-warning-design-entry-30). No product found adjusts its alerts for medication, so that part looks the most original.
 
@@ -30,6 +30,22 @@ Early warning first appears in entry 30 (December 22, 2026); see [Early warning 
 | [Luna Band](https://www.techradar.com/health-fitness/looking-for-a-subscription-free-whoop-band-this-screenless-rival-could-be-the-voice-led-wearable-youre-looking-for) | Screenless health band, about $149; logs meals, symptoms and emotions by voice through the iPhone's mic |
 | [Amazon Bee](https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/) | Always-listening wristband or clip, from $75 |
 | Friend, Plaud NotePin | AI companion pendant; clip-on recorder. Neither found to have bipolar features |
+
+## How the full idea compares (entries 30–32)
+
+"Not found" means this research didn't find it, not that it doesn't exist.
+
+| | Voice | Sleep/vitals | Bipolar alerts | Adjusts for meds | Learns the person | Quick thoughts, word for word | Seeking medical clearance |
+|---|---|---|---|---|---|---|---|
+| MindNumbers | Yes | Yes | Yes | Logs only | Not found | No | Not found; calls itself a wellness tool |
+| PolarGuard | No | Yes | Prototype | Not found | Personal baseline | No | Yes, FDA |
+| MoodMon | Yes | Not confirmed | Yes | Not found | Personal alert thresholds | No | Yes, Europe |
+| PiLY / Nagome | Yes | PiLY only | No | No | Not found | Yes | Not found |
+| Thought Band (planned) | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
+
+- **MoodMon may be the most serious rival.** [Its developer](https://britenet.eu/case-study/innovative-artificial-intelligence-based-system-for-supporting-the-treatment-of-affective-disorders/) describes a platform for patients, doctors and families, and it's [reportedly working toward European certification](https://reinvantage.org/?p=1519).
+- **Combining features isn't enough by itself**, since rivals could add some of them. Proof that it works, clearance, and medication-aware personal data collected over time are harder to copy.
+- **Nobody having done it doesn't prove people will pay.** The Thought Band row is a plan; some of the others already exist.
 
 ## What the research shows
 
@@ -86,10 +102,51 @@ From Zepp's developer docs; not tested on the watch.
 - An alert, or no alert, shouldn't be a reason to change meds without the prescriber.
 - Send one calm message at a time; constant checking can feed anxiety and hurt sleep.
 
+### Bipolar 1 and bipolar 2
+
+- Bipolar 2 involves hypomania and depression rather than full mania. Hypomania is subtler and can feel like a good week, so an outside signal could be especially useful.
+- In the Korean study, hypomania scored 0.95 (39 episodes), mania 0.98 (21 episodes) and depression 0.80, so depression is the hardest to catch.
+- The daily rating should cover mood, energy and how much sleep felt needed. High energy on little sleep is a sign that mood alone can miss.
+
+### Testing with other people
+
+- Results from one person don't show that it works for another. Mania may give a stronger signal than hypomania.
+- Agree while they're well on what's collected, who sees it and what happens after an alert. They can stop and delete everything at any time.
+- Run it silently at first, alongside their usual care, never instead of it.
+- Store each person's data separately and never in a public repo.
+
+## Personal model service (entry 31)
+
+Possible pitch: "it learns your warning signs." MindNumbers deletes recordings after scoring them, so it can't later train on someone's old audio. Thought Band could, with permission.
+
+| Stage | Unlocks when | What the person gets |
+|---|---|---|
+| 1. Baseline | A few weeks of ordinary data | "This is unusual for you" |
+| 2. Tuned alerts | Enough alerts marked right or wrong | Fewer false alarms |
+| 3. Personal model | Several labeled episodes or clear mood shifts | Learns their own pattern |
+
+- **Unlock by data, not time.** Some people may take years to reach stage 3, so the first two stages have to be worth using on their own.
+- **Make it earn its place.** Train on older data, test on newer data, and switch only if it beats the baseline.
+- **Adapt a shared model** built from many consenting users instead of training from scratch.
+- **Use a small prediction model for vitals.** Fine-tuning a speech or language model suits a different job: learning someone's accent, vocabulary and sorting preferences. That could come sooner.
+- **Keep each model private:** trained only with permission, never shared, deleted with the person's data, ideally run locally.
+- **Save raw data from the start:** audio, sleep times, heart rate, medication changes and mood ratings, all timestamped.
+
+## FDA clearance (entry 32)
+
+General information, not legal advice.
+
+- No FDA-cleared product that predicts bipolar episodes turned up, but the FDA's own databases weren't searched.
+- If there is no similar cleared product, the likely route is De Novo, not a 510(k), which relies on an existing one.
+- One analysis puts the standard De Novo fee at [about $191,000 for 2027](https://www.greenlight.guru/blog/part-2-de-novo-whats-new-in-2027), with [reduced fees for small businesses](https://www.fda.gov/medicaldevices/deviceregulationandguidance/howtomarketyourdevice/premarketsubmissions/ucm577696.htm). A clinical study would cost extra.
+- The exact claim matters. "Detects changes" may be easier to prove than "predicts episodes."
+- Who can help: a bipolar researcher as a study partner, a regulatory consultant who has taken software through De Novo, and the FDA's Pre-Submission process for official early feedback.
+- One person's data won't be enough for the FDA, but it can show whether a proper study is worth running.
+
 ## Still open
 
 1. **Is there past data?** Apple Health history from a watch or iPhone worn through an earlier episode could show a personal pattern right away.
-2. **Personal or for sale?** Entry 22 drops selling for now; entry 29 adds a marketing angle.
+2. **When does it move from personal to a product?** Entry 22 drops selling for now; entries 29, 31 and 32 point toward selling it eventually.
 3. **How does sleep data get in?** Either through a watch app (Zepp's docs list sleep stages) or Apple Health. Neither is tested on the Bip 6.
 4. **Are short notes enough for voice analysis?** MindNumbers says recordings under 2 minutes are less reliable, so a short daily check-in might be needed too.
 5. **What happens with suicidal thoughts?** Entry 3 wants them recorded as normal thoughts. That needs rethinking if a child wears it and a parent sees a live view.
@@ -97,4 +154,4 @@ From Zepp's developer docs; not tested on the watch.
 
 ## Limits of this research
 
-The heart rate, movement and medication studies were read as abstracts, not in full. Nirva, PiLY, Nagome, Sandbar, Luna and Bee details come from search summaries, not from reading the original pages. The trademark's current status wasn't checked with the USPTO.
+The heart rate, movement and medication studies were read as abstracts, not in full. Nirva, PiLY, Nagome, Sandbar, Luna, Bee, MoodMon certification and FDA fee details come from search summaries, not from reading the original pages. The trademark's current status wasn't checked with the USPTO.
