@@ -158,3 +158,9 @@ The timeline should reflect the actual time between recordings through the spaci
 ## 29 — December 21, 2026 — Name idea "Polar" and marketing to parents of mentally ill kids
 
 > Add idea to the stop band. First of all, a name idea could be to call it polar, like as in like bipolar, or unipolar, like unipolar depression, or like bipolar depression. And a marketing angle could be to parents of mentally ill kids. Show it as something that is like one of a kind, and it's like can also like show the parents like a live knowledge graph, I guess, of how their kid's doing or whatever.
+
+## 30 — December 22, 2026 — Early warning from sleep, voice, biometrics and medications
+
+*Claude's research on this is kept separately in [claude-notes.md](claude-notes.md).*
+
+> I'd be interested in doing early warning with sleep plus voice analysis and perhaps other biometrics and maybe fine tune a model or something for tracking vitals taking into account medications, and that way it could see like increased heartrate w mania and stuff or more jitteriness with mania vs less with depression

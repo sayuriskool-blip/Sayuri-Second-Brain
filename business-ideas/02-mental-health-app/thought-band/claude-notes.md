@@ -6,7 +6,7 @@ Competitor and evidence research by Claude, December 22, 2026. Not Sayuri's word
 
 "Quick voice notes plus early warning for bipolar episodes" is mostly taken. **MindNumbers** already combines voice, sleep and change alerts for bipolar. What still looks open is narrower: quick thoughts kept in the user's exact words, lined up with sleep and mood over time.
 
-Early warning is also not in the Thought Band entries so far. The closest is in the [journaling app](../journaling-app/verbatim-prompts.md): "days since" timers and correlations.
+Early warning first appears in entry 30 (December 22, 2026); see [Early warning design](#early-warning-design-entry-30). No product found adjusts its alerts for medication, so that part looks the most original.
 
 ## Closest products
 
@@ -42,15 +42,59 @@ Early warning is also not in the Thought Band entries so far. The closest is in 
 - **Name:** risky for a product. Polar Electro sells a [screenless wristband](https://www.polar.com/en/loop) and has a [US trademark for heart rate monitors](https://trademark.justia.com/743/40/polar-74340967.html). PolarGuard is already in bipolar tracking. Check with a trademark lawyer.
 - **Parents:** "one of a kind" wouldn't hold up, because MindNumbers lets a parent invite someone and see what that person chooses to share.
 
+## Early warning design (entry 30)
+
+Two suggested changes to the idea: start with a personal baseline instead of a fine-tuned model, and treat heart rate as a supporting signal.
+
+### How strong each signal is
+
+| Signal | Evidence | Use it for |
+|---|---|---|
+| Sleep length and timing | Strongest of these (see the studies above) | Main signal |
+| Movement | Agitation happens in depression too. In [one small study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5331021/) of 34 inpatients, 42% of bipolar depression cases were misread as mania | Second signal |
+| Voice | Promising, but needs tuning to each person | Second signal |
+| Resting heart rate | Mixed. Some studies link a rise to mania; [a 24-person study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12440259) links it to depression | "Something changed", not which direction |
+| Heart rate variability | [Shifts as episodes resolve](https://pmc.ncbi.nlm.nih.gov/articles/PMC11449927), but didn't clearly separate mania from depression | Same |
+
+### Medication
+
+- Some antipsychotics are linked to [lower heart rate variability](https://pmc.ncbi.nlm.nih.gov/articles/PMC4080916).
+- General knowledge, not looked up for these notes: lithium can cause tremor, stimulants can raise heart rate, and sedating meds change sleep.
+- Log each dose, missed dose and change, and compare the person with themselves on the same meds. After a change, relearn the baseline and mark alerts as less certain.
+
+### Why not fine-tune yet
+
+A model needs examples of episodes, and one person has only a few. A baseline needs just a stretch of ordinary days, and it can show why it fired: "sleep down 2 hours for 3 nights, moving more, talking faster than your normal." A model could be trained later on labeled personal history.
+
+### What the Bip 6 can do
+
+From Zepp's developer docs; not tested on the watch.
+
+- **Available to apps:** [sleep stages and naps](https://docs.zepp.com/docs/reference/device-app-api/newAPI/sensor/Sleep/), [resting heart rate](https://docs.zepp.com/docs/reference/device-app-api/newAPI/sensor/HeartRate/) and a [stress score](https://docs.zepp.com/docs/reference/device-app-api/newAPI/sensor/Stress/). Raw heart rate variability wasn't found.
+- **Main obstacle:** [background apps can't use the motion sensor](https://docs.zepp.com/docs/guides/framework/device/app-service/), so all-day jitteriness tracking probably won't work. Step patterns, or a short stillness test while recording, could stand in.
+
+### Build order
+
+1. **Collect:** sleep, resting heart rate, steps, meds, voice notes and a 10-second daily mood rating. The rating is what lets alerts be checked.
+2. **After 1–2 months:** run baseline alerts silently and compare them with how the person actually felt.
+3. **Then:** add voice features such as pace, pitch and pauses, using one daily check-in of about 2 minutes.
+4. **Much later:** a trained model.
+
+### Alert safety
+
+- Decide the alert plan while well, ideally with a psychiatrist: who gets told and what to do.
+- An alert, or no alert, shouldn't be a reason to change meds without the prescriber.
+- Send one calm message at a time; constant checking can feed anxiety and hurt sleep.
+
 ## Still open
 
-1. **Is early warning a goal?** If so, sleep data is the simplest starting point.
+1. **Is there past data?** Apple Health history from a watch or iPhone worn through an earlier episode could show a personal pattern right away.
 2. **Personal or for sale?** Entry 22 drops selling for now; entry 29 adds a marketing angle.
-3. **How does sleep data get in?** Entry 22 wants sleep tracking. How detailed the Bip 6's sleep data is in Apple Health is unconfirmed.
+3. **How does sleep data get in?** Either through a watch app (Zepp's docs list sleep stages) or Apple Health. Neither is tested on the Bip 6.
 4. **Are short notes enough for voice analysis?** MindNumbers says recordings under 2 minutes are less reliable, so a short daily check-in might be needed too.
 5. **What happens with suicidal thoughts?** Entry 3 wants them recorded as normal thoughts. That needs rethinking if a child wears it and a parent sees a live view.
 6. **When does AI processing become local?** Entries 2 and 17 want it for privacy and marketing; entry 8 postpones it.
 
 ## Limits of this research
 
-Nirva, PiLY, Nagome, Sandbar, Luna and Bee details come from search summaries, not from reading the original pages. The trademark's current status wasn't checked with the USPTO.
+The heart rate, movement and medication studies were read as abstracts, not in full. Nirva, PiLY, Nagome, Sandbar, Luna and Bee details come from search summaries, not from reading the original pages. The trademark's current status wasn't checked with the USPTO.
