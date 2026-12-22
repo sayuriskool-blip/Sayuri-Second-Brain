@@ -2,6 +2,10 @@
 
 Each item: a brief description and a link that opens a new Claude chat with the research question prefilled. When an item is learned, move it to [learned.md](learned.md) with the date and a one-line takeaway.
 
+## High priority (winter break)
+
+- [ ] **Read Paul Graham essays** — Most important: Hackers and Painters, and How to Do Great Work. [Research ↗](https://claude.ai/new?q=I%20want%20to%20read%20Paul%20Graham%27s%20essays%20over%20winter%20break%2C%20starting%20with%20the%20two%20most%20important%3A%20Hackers%20and%20Painters%2C%20and%20How%20to%20Do%20Great%20Work.%20Context%3A%20I%27m%20a%20first-year%20AI-for-business%20student%20building%20iOS%20and%20personal%20AI%20projects%20with%20Claude%20Code%20and%20Codex%20%28I%20have%20both%20subscriptions%29%2C%20an%20always-on%20Mac%2C%20a%20Windows%20laptop%2C%20and%20a%20gaming%20PC%20with%20an%20RTX%204090%20%2824GB%29%20and%2064GB%20RAM.%20Search%20for%20the%20most%20current%20information%20first%2C%20link%20me%20to%20both%20essays%20on%20paulgraham.com%2C%20suggest%20which%20other%20essays%20to%20read%20next%20and%20in%20what%20order%2C%20and%20end%20with%20a%20one-line%20takeaway%20I%20can%20save%20to%20my%20learned%20list.)
+
 ## Core concepts (winter break optimization stage)
 
 - [ ] **Verification and checks** — How agents check their own work. [Research ↗](https://claude.ai/new?q=I%20want%20to%20learn%20about%20how%20AI%20coding%20agents%20verify%20their%20own%20work%20%28tests%2C%20simulator%20screenshots%20and%20video%2C%20letting%20agents%20see%20what%20I%20see%29.%20Context%3A%20I%27m%20a%20first-year%20AI-for-business%20student%20building%20iOS%20and%20personal%20AI%20projects%20with%20Claude%20Code%20and%20Codex%20%28I%20have%20both%20subscriptions%29%2C%20an%20always-on%20Mac%2C%20a%20Windows%20laptop%2C%20and%20a%20gaming%20PC%20with%20an%20RTX%204090%20%2824GB%29%20and%2064GB%20RAM.%20Search%20for%20the%20most%20current%20information%20first%2C%20explain%20it%20clearly%20for%20someone%20new%20to%20it%2C%20point%20me%20to%20the%20best%20existing%20tools%20or%20resources%2C%20and%20end%20with%20a%20one-line%20takeaway%20I%20can%20save%20to%20my%20learned%20list.)
