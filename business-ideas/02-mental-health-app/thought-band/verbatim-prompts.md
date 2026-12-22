@@ -164,3 +164,13 @@ The timeline should reflect the actual time between recordings through the spaci
 *Claude's research on this is kept separately in [claude-notes.md](claude-notes.md).*
 
 > I'd be interested in doing early warning with sleep plus voice analysis and perhaps other biometrics and maybe fine tune a model or something for tracking vitals taking into account medications, and that way it could see like increased heartrate w mania and stuff or more jitteriness with mania vs less with depression
+
+## 31 — December 22, 2026 — Personal model as a later service
+
+> So like all this biometric stuff and voice stuff and whatever and then ALSO maybe service of after a while of data collection to fine tune a model on the persons data
+
+## 32 — December 22, 2026 — FDA clearance
+
+*Excerpt.*
+
+> I would want to eventually try to pursue FDA clearance
