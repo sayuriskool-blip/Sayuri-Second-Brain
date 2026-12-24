@@ -21,7 +21,7 @@ Models chosen to tinker with, not part of another project. The tables below are 
 | Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Not in an app yet. 100% with its image and speed add-ons | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
 | Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Not in an app yet | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
 | Qwen4 35B | **General chat (144%, too big)** | Snowball | Ready in Ollama as `qwen4:35b-a3b` | `C:\Users\PC\.ollama\models` |
-| Qwen4 35B Uncensored | **Fast uncensored chat (136%, too big)** | Snowball | Downloading since 2026-12-24 | `C:\Users\PC\Models\Qwen4-35B-A3B-Uncensored` |
+| Qwen4 35B Uncensored | **Fast uncensored chat (136%, too big)** | Snowball | Not in an app yet. Tested at 98 tokens a second | `C:\Users\PC\Models\Qwen4-35B-A3B-Uncensored` |
 
 ## Chat
 
