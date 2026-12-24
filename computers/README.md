@@ -1,4 +1,4 @@
-# My computers
+# Computers
 
 What is on each computer and where to find it. The files themselves stay where they are; these notes hold the name, use and location.
 

@@ -1,4 +1,4 @@
-# AI models I have downloaded
+# Downloaded AI models
 
 Checked 2026-12-24. The Mac has not been checked. Uses marked * are a best guess from file and folder names.
 
@@ -12,9 +12,9 @@ Checked 2026-12-24. The Mac has not been checked. Uses marked * are a best guess
 | Big | 70-100% | Needs the graphics card to itself |
 | Too big | Over 100% | Spills into regular memory, so it runs slower than it could |
 
-## My picks
+## Picked to try
 
-Models I chose myself to tinker with, not part of another project. The tables below are for models that came with a project or app.
+Models Sayuri chose to tinker with, not part of another project. The tables below are for models that came with a project or app.
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
