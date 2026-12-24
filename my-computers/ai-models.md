@@ -12,13 +12,20 @@ Checked 2026-12-24. The Mac has not been checked. Uses marked * are a best guess
 | Big | 70-100% | Needs the graphics card to itself |
 | Too big | Over 100% | Spills into regular memory, so it runs slower than it could |
 
+## My picks
+
+Models I chose myself to tinker with, not part of another project. The tables below are for models that came with a project or app.
+
+| Model | What it's for | Computer | Status | Location |
+|---|---|---|---|---|
+| Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Not in an app yet. 100% with its image and speed add-ons | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
+| Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Not in an app yet | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
+
 ## Chat
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
 | Qwen4 35B | **Harder Opensky tasks (144%, too big)** | Snowball | Keeping it, unused | Ollama |
-| Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Not in an app yet. 100% with its image and speed add-ons | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
-| Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Not in an app yet | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
 | Qwen3-VL 8B | **Opensky screen clicker (26%, small)** | Snowball | Opensky on hold | Ollama |
 | Qwen3-VL 4B | **Opensky request sorter (17%, small)** | Snowball | Opensky on hold | Ollama |
 | `fastcrw-extract` | **Web page reader (10%, small)** | Laptop | In use | `C:\Users\siris\.ollama\models` |
