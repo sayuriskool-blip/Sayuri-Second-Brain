@@ -18,10 +18,10 @@ Models chosen to tinker with, not part of another project. The tables below are 
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
-| Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Not in an app yet. 100% with its image and speed add-ons | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
-| Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Not in an app yet | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
-| Qwen4 35B | **General chat (144%, too big)** | Snowball | Ready in Ollama as `qwen4:35b-a3b` | `C:\Users\PC\.ollama\models` |
-| Qwen4 35B Uncensored | **Fast uncensored chat (136%, too big)** | Snowball | Not in an app yet. Tested at 98 tokens a second | `C:\Users\PC\Models\Qwen4-35B-A3B-Uncensored` |
+| Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Ready in Ollama as `muse-glimmer-64k`, text only | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
+| Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Ready in Ollama as `muse-glimmer-uncensored-64k`, text only | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
+| Qwen4 35B | **General chat (144%, too big)** | Snowball | Ready in Ollama as `qwen4:35b-a3b`, or `qwen4-64k` for T3 Code | `C:\Users\PC\.ollama\models` |
+| Qwen4 35B Uncensored | **Fast uncensored chat (136%, too big)** | Snowball | Ready in Ollama as `qwen4-uncensored-64k`, text only | `C:\Users\PC\Models\Qwen4-35B-A3B-Uncensored` |
 
 ## Chat
 
