@@ -20,12 +20,12 @@ Models I chose myself to tinker with, not part of another project. The tables be
 |---|---|---|---|---|
 | Muse Glimmer 1.5 30B | **General chat (85%, big)** | Snowball | Not in an app yet. 100% with its image and speed add-ons | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B` |
 | Muse Glimmer 1.5 30B Uncensored | **Uncensored chat (77%, big)** | Snowball | Not in an app yet | `C:\Users\PC\Models\Muse-Glimmer-1.5-30B-Uncensored` |
+| Qwen4 35B | **General chat (144%, too big)** | Snowball | Ready in Ollama as `qwen4:35b-a3b` | `C:\Users\PC\.ollama\models` |
 
 ## Chat
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
-| Qwen4 35B | **Harder Opensky tasks (144%, too big)** | Snowball | Keeping it, unused | Ollama |
 | Qwen3-VL 8B | **Opensky screen clicker (26%, small)** | Snowball | Opensky on hold | Ollama |
 | Qwen3-VL 4B | **Opensky request sorter (17%, small)** | Snowball | Opensky on hold | Ollama |
 | `fastcrw-extract` | **Web page reader (10%, small)** | Laptop | In use | `C:\Users\siris\.ollama\models` |
