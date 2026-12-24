@@ -39,11 +39,7 @@ Checked 2026-12-24. The Mac has not been checked. Uses marked * are a best guess
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
-| Whisper large-v3 | **Speech to text, Vowen (12%, small)*** | Snowball | Installed | `C:\Users\PC\AppData\Roaming\vowen\models` |
-| Cohere Transcribe | **Speech to text, Handy (7%, tiny)*** | Snowball | Installed | `C:\Users\PC\.cache\huggingface\hub` |
-| Parakeet v2 | **Speech to text, Handy (3%, tiny)*** | Snowball | Installed | `C:\Users\PC\.cache\huggingface\hub` |
-| Parakeet Unified | **Speech to text, Handy (3%, tiny)*** | Snowball | Installed | `C:\Users\PC\.cache\huggingface\hub` |
-| Parakeet v2 int8 | **Speech to text, Vowen (3%, tiny)*** | Snowball | Installed | `C:\Users\PC\AppData\Roaming\vowen\models` |
+| Parakeet Unified | **Speech to text, Handy (3%, tiny)** | Snowball | In use | `C:\Users\PC\.cache\huggingface\hub` |
 
 ## How the percent is worked out
 
