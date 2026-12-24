@@ -332,6 +332,7 @@ Before going back to Spaces Mail, set up the general tools and understanding tha
 - [ ] Fewer approvals: Claude Code auto mode and allowlists for recurring commands.
 - [ ] A simple second brain exists (see below).
 - [ ] Lazily built: hotkey + voice, scripts before clicking, cross-machine control of the Mac, proactive shortcut suggestions, and a Claude-refuses-then-Codex fallback.
+- [ ] **Test iPhone control and integration on Windows before deciding on the Mac:** try [iDesktop](https://github.com/realxhabib/iDesktop) for a floating, resizable iPhone window, mouse/keyboard control and two-way text/image clipboard; [Mirract](https://github.com/RayrenSX/iPhoneMirror) for file transfer and AI automation via local API/MCP; and [LocalSend](https://localsend.org/) for free wireless file transfers. Compare with native Mac iPhone Mirroring on responsiveness, wireless reconnection, clipboard in both directions, drag-and-drop/file transfer, and whether the phone must stay unlocked. Check iOS-version compatibility (iDesktop HD requires iOS 27+) and review third-party permissions before trusting the phone to these tools. All three are free/open source; exact feature parity and speed are still to be tested. If Windows covers daily needs, consider keeping a Mac primarily for Xcode/iOS testing.
 - [ ] Core concepts understood: verification and checks, context rot and fresh sessions, instruction files, MCP vs API, coordinators and sub-agents, parallel agents and background computer use, local vs cloud models.
 
 ### Simple second brain
