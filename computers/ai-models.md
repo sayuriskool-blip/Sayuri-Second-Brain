@@ -14,7 +14,7 @@ Checked 2026-12-24. The Mac has not been checked. Uses marked * are a best guess
 
 ## Picked to try
 
-Models Sayuri chose to tinker with, not part of another project. The tables below are for models that came with a project or app.
+Models chosen to tinker with, not part of another project. The tables below are for models that came with a project or app.
 
 | Model | What it's for | Computer | Status | Location |
 |---|---|---|---|---|
