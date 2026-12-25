@@ -13,7 +13,7 @@ Each business idea has its own folder containing `verbatim-prompts.md`: the user
 | 9 — Screenshot organizer (image-sourced) | [09-screenshot-organizer](09-screenshot-organizer/verbatim-prompts.md) |
 | 10 — AI PC task manager (related to hardware monitor; separate for now) | [10-ai-pc-task-manager](10-ai-pc-task-manager/verbatim-prompts.md) |
 | 11 — Professor ratings course selection tool | [11-professor-ratings-course-selection](11-professor-ratings-course-selection/verbatim-prompts.md) |
-| 12 — Data-funded free clothing with tracking sensors | [12-data-funded-free-clothing](12-data-funded-free-clothing/verbatim-prompts.md) |
+| 12 — Human data selling: free clothing with tracking sensors | [12-human-data-selling](12-human-data-selling/verbatim-prompts.md) |
 | 13 — Fitness Inventions: wrist camera, laser and fold-out food scale for the most accurate calorie estimates (fitness spin-off of Thought Band; merges 13, 16 and 28) | [Fitness Inventions](13-fitness-inventions/verbatim-prompts.md) |
 | 14 — Modular interchangeable phone grip case | [14-modular-interchangeable-phone-grip-case](14-modular-interchangeable-phone-grip-case/verbatim-prompts.md) |
 | 17 — Portable private voice AI gadget | [17-portable-private-voice-ai-gadget](17-portable-private-voice-ai-gadget/verbatim-prompts.md) |

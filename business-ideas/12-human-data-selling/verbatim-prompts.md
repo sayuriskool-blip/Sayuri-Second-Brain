@@ -1,4 +1,4 @@
-# Data-Funded Free Clothing — Verbatim User Prompts
+# Human Data Selling — Verbatim User Prompts
 
 ## Original concept — November 20, 2026
 
